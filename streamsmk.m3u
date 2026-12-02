@@ -6,6 +6,12 @@ http://45.188.229.33:8000/play/a1iw
 #EXTINF:-1, Dsports
 http://13.140.226.5:8000/play/DSPORT/index.m3u8
 
+#EXTINF:-1, DSports
+http://escuadronx.com:8080/66zKrn45ds/EWaFk099fg/153192
+
+#EXTINF:-1, Win Sports
+http://186.33.57.100:8000/play/a14s
+
 #EXTINF:-1, TELEFE INTERIOR 1080i 50fps
 https://tvfuego.cdn.rcs.net.ar/HGxWMSZtXcn2A3b9zrDfUL/yb00000004pgcoaan51zn2w74bzgpszr_hls/playlist.m3u8
 
