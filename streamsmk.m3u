@@ -1,7 +1,10 @@
 #EXTM3U
 
-#EXTINF:-1, Decodificador Sin Servicio Directv
-http://138.59.227.20:8000/play/a0ft
+#EXTINF:-1, Dsports
+http://45.188.229.33:8000/play/a1iw
+
+#EXTINF:-1, Dsports
+http://13.140.226.5:8000/play/DSPORT/index.m3u8
 
 #EXTINF:-1, TELEFE INTERIOR 1080i 50fps
 https://tvfuego.cdn.rcs.net.ar/HGxWMSZtXcn2A3b9zrDfUL/yb00000004pgcoaan51zn2w74bzgpszr_hls/playlist.m3u8
