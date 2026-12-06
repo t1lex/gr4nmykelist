@@ -9,17 +9,14 @@ http://13.140.226.5:8000/play/DSPORT/index.m3u8
 #EXTINF:-1, DSports
 http://escuadronx.com:8080/66zKrn45ds/EWaFk099fg/153192
 
+#EXTINF:-1, DSPORTS URUGUAY PREMIUM
+https://labs.n4ri.xyz/testing/live/cyx_8889934D10CFE5077DA50D.m3u8
+
 #EXTINF:-1, Win Sports
 http://186.33.57.100:8000/play/a14s
 
 #EXTINF:-1, TELEFE INTERIOR 1080i 50fps
 https://tvfuego.cdn.rcs.net.ar/HGxWMSZtXcn2A3b9zrDfUL/yb00000004pgcoaan51zn2w74bzgpszr_hls/playlist.m3u8
-
-#EXTINF:-1, EL TRECE SATELLITAL 720i 30fps
-https://joy.nx-pc.edge-apps.net/hls/e5df7-k5p3m-2m2nf-jnd7m.m3u8
-
-#EXTINF:-1, Somos La Pampa
-http://nexusconnects.org/play/live.php?mac=00:1A:79:A2:B8:2E&stream=1090559&extension=ts
 
 #EXTINF:-1, Canal 8 Mar Del Plata
 https://canal8mdq.unpocodeawita.workers.dev/
@@ -63,9 +60,6 @@ http://138.59.227.20:8000/play/a05u
 #EXTINF:-1, La Nacion+
 http://138.59.227.20:8000/play/a05y
 
-#EXTINF:-1, Canal 26 (Opcion 1)
-http://138.59.227.20:8000/play/a05x
-
 #EXTINF:-1, Canal 26 (Opcion 2)
 http://45.184.109.10/live/69393EAE6ADBC65A68F942022362A202/12.m3u8
 
@@ -102,9 +96,6 @@ https://cdn.40mediagroup.com/live/c7eds/TLMasSV/SA_LIVE_hls_enc/tracks-v1a1/mono
 #EXTINF:-1, Stream de TL+ de un astra
 http://216.244.158.194:8000/play/a0v9
 
-#EXTINF:-1, TNT Sports Premium Arg
-http://45.184.109.10/live/69393EAE6ADBC65A68F942022362A202/86.m3u8
-
 #EXTINF:-1, TNT Sports Premium Arg (2)
 http://181.209.37.74:8001/play/a06z/index.m3u8?token=miguel2026
 
@@ -123,23 +114,14 @@ http://45.134.141.161:2200/ARG/Eurosport_1_HD/index.m3u8
 #EXTINF:-1, Eurosport 2 (Spain)
 http://45.134.141.161:2200/ARG/Eurosport_2_HD/index.m3u8
 
-#EXTINF:-1, ESPN (Chile)
-http://45.181.120.65:9087/play/a0kj
-
 #EXTINF:-1, ESPN (Chile) (Opc 2)
 http://m3u.tvcluboficial.com/free/ReachBot/Kip/1132.m3u8
 
 #EXTINF:-1, ESPN (Sur)
 http://38.3.176.165:15002/play/a0qu
 
-#EXTINF:-1, ESPN (Argentina)
-http://138.59.227.20:8000/play/a099
-
 #EXTINF:-1, ESPN (Arg) (Opc 2)
 http://m3u.tvcluboficial.com/free/ReachBot/Kip/1111.m3u8
-
-#EXTINF:-1, ESPN (Colombia)
-http://181.205.205.170:8001/play/a0ua
 
 #EXTINF:-1, ESPN (Co) (Opc 2)
 http://m3u.tvcluboficial.com/free/ReachBot/Kip/1107.m3u8
@@ -165,23 +147,8 @@ https://cdn-aovivo-atualplay.nxtv.com.br/ESPN_5/index.m3u8
 #EXTINF:-1, ESPN 6 (Br)
 https://cdn-aovivo-atualplay.nxtv.com.br/ESPN_6/index.m3u8
 
-#EXTINF:-1, ESPN 2
-http://45.184.109.10/live/69393EAE6ADBC65A68F942022362A202/26.m3u8
-
-#EXTINF:-1, ESPN 6
-http://45.184.109.10/live/69393EAE6ADBC65A68F942022362A202/25.m3u8
-
 #EXTINF:-1, ESPN Premium (Arg)
-http://200.85.51.158:64333/play/a02i
-
-#EXTINF:-1, ESPN Premium (Arg) (Opcion 2)
-http://45.188.229.33:8000/play/a1di
-
-#EXTINF:-1, ESPN Premium (Arg) (Opcion 3)
-http://181.232.188.21:8282/play/a05e
-
-#EXTINF:-1, TyC Sports
-http://181.232.188.21:8282/play/a05h
+http://181.209.37.74:8001/play/a086/index.m3u8?token=miguel2026
 
 #EXTINF:-1, TyC Sports (Opc 2)
 https://live-04-11-tyc-app-web.vodgc.net/tyc24/index.m3u8
