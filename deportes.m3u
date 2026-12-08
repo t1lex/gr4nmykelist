@@ -1,1 +1,19 @@
 #EXTM3U
+
+#EXTINF:-1, Teledeporte España
+http://dejatedemamadas.neospaxy.top:8080/3541717342673167/27bc2766868a/5735
+
+#EXTINF:-1, ESPN Argentina
+http://181.209.37.74:8001/play/a099/index.m3u8?token=miguel2026
+
+#EXTINF:-1, ESPN Colombia
+http://181.205.205.170:8001/play/a0ua
+
+#EXTINF:-1, ESPN 2 Argentina
+http://181.209.37.74:8001/play/a098/index.m3u8?token=miguel2026
+
+#EXTINF:-1, ESPN 3 Argentina
+http://181.209.37.74:8001/play/a09a/index.m3u8?token=miguel2026
+
+#EXTINF:-1, L1 Max Perú
+http://45.5.57.58:8000/play/a05u
