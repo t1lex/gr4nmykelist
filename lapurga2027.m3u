@@ -9,18 +9,6 @@ http://177.53.153.207:8000/play/a006
 #EXTINF:-1, Fox Sports 3 Arg
 http://dejatedemamadas.neospaxy.top:8080/3541717342673167/27bc2766868a/10084
 
-#EXTINF:-1, Tooncast Brasil
-http://srv.mypanel.life:8080/jju4420/NebeQ90Mp1/3758
-
-#EXTINF:-1, Discovery Science Br
-http://srv.mypanel.life:8080/jju4420/NebeQ90Mp1/3999
-
-#EXTINF:-1, Discovery Theater Br
-http://srv.mypanel.life:8080/jju4420/NebeQ90Mp1/3997
-
-#EXTINF:-1, Discovery World Br
-http://srv.mypanel.life:8080/jju4420/NebeQ90Mp1/3991
-
 #EXTINF:-1, Tooncast Mexico
 http://escuadronx.com:8080/66zKrn45ds/EWaFk099fg/68269
 
@@ -32,6 +20,19 @@ http://escuadronx.com:8080/66zKrn45ds/EWaFk099fg/68306
 
 #EXTINF:-1, Discovery World (SAP Inglés) Mx
 http://escuadronx.com:8080/66zKrn45ds/EWaFk099fg/68308
+
+
+#EXTINF:-1, Tooncast Brasil
+http://srv.mypanel.life:8080/jju4420/NebeQ90Mp1/3758
+
+#EXTINF:-1, Discovery Science Br
+http://srv.mypanel.life:8080/jju4420/NebeQ90Mp1/3999
+
+#EXTINF:-1, Discovery Theater Br
+http://srv.mypanel.life:8080/jju4420/NebeQ90Mp1/3997
+
+#EXTINF:-1, Discovery World Br
+http://srv.mypanel.life:8080/jju4420/NebeQ90Mp1/3991
 
 #EXTINF:-1, Radio Planeta Perú
 https://mdstrm.com/audio/6839e274f40e6b9832e37633/live.m3u8
