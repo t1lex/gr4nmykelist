@@ -17,3 +17,12 @@ http://181.209.37.74:8001/play/a09a/index.m3u8?token=miguel2026
 
 #EXTINF:-1, L1 Max Perú
 http://45.5.57.58:8000/play/a05u
+
+#EXTINF:-1, TyC Sports Internacional
+http://45.170.130.224:8000/play/a020
+
+#EXTINF:-1, TyC Internacional 2
+http://158.172.217.18:8000/play/a00w
+
+#EXTINF:-1, TyC Sports Inter 3
+http://190.128.255.62:2222/play/a0c2
