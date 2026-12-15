@@ -18,6 +18,33 @@ http://186.33.57.100:8000/play/a14s
 #EXTINF:-1, TELEFE INTERIOR 1080i 50fps
 https://tvfuego.cdn.rcs.net.ar/HGxWMSZtXcn2A3b9zrDfUL/yb00000004pgcoaan51zn2w74bzgpszr_hls/playlist.m3u8
 
+#EXTINF:-1, Telefe Internacional
+http://190.60.60.114:8000/play/a00r
+
+#EXTINF:-1, Telefe Int 2
+http://181.232.188.21:8282/play/a022
+
+#EXTINF:-1, Telefe Int 3
+http://190.108.83.69:8000/play/a08l
+
+#EXTINF:-1, Telefe Int 4
+http://181.224.255.210:8001/play/a0q5
+
+#EXTINF:-1, Telefe Int 5
+https://cdnbarinas.tvzamora.com/telefe/index.m3u8
+
+#EXTINF:-1, eloncetv Salta
+https://canal11saltatv.unpocodeawita.workers.dev
+
+#EXTINF:-1, Canal 2 Posadas
+https://nd106.republicaservers.com:4433/hls/canal2misioness/index.m3u8
+
+#EXTINF:-1, Canal 7 Neuquen
+https://stream.arcast.com.ar/c7nq/ngrp:c7nq_all/playlist.m3u8
+
+#EXTINF:-1, Canal 7 Jujuy
+https://stream.arcast.live/canal7jujuy/ngrp:canal7jujuy_all/playlist.m3u8
+
 #EXTINF:-1, Canal 8 Mar Del Plata
 https://canal8mdq.unpocodeawita.workers.dev/
 
