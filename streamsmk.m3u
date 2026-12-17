@@ -162,6 +162,15 @@ http://190.128.214.97:64333/play/a01l
 #EXTINF:-1, TyC Internacional (Opc 2)
 http://181.78.88.113:9800/play/a0gx
 
+#EXTINF:-1, TyC Sports Inter opc 3
+http://45.170.130.224:8000/play/a020
+
+#EXTINF:-1, TyC Internacional 4
+http://158.172.217.18:8000/play/a00w
+
+#EXTINF:-1, TyC Sports Inter op 5
+http://190.128.255.62:2222/play/a0c2
+
 #EXTINF:-1, Dsports
 http://45.188.229.33:8000/play/a1iw
 
