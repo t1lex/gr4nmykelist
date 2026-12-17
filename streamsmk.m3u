@@ -33,6 +33,9 @@ https://canal8mdq.unpocodeawita.workers.dev/
 #EXTINF:-1, Canal 9 Resistencia
 http://coninfo.net:1935/9linklivert/smil:9linkmultibr.smil/playlist.m3u8
 
+#EXTINF:-1, El Tres Rosario
+https://smt-usr-edge01.sensa.com.ar/output/ARR2/C3RH/playlist.m3u8
+
 #EXTINF:-1, El Trece Internacional
 http://45.184.109.10/live/69393EAE6ADBC65A68F942022362A202/23.m3u8
 
