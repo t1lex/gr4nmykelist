@@ -150,6 +150,9 @@ https://cdn-aovivo-atualplay.nxtv.com.br/ESPN_6/index.m3u8
 #EXTINF:-1, ESPN Premium (Arg)
 http://181.209.37.74:8001/play/a086/index.m3u8?token=miguel2026
 
+#EXTINF:-1, TDP España
+http://dejatedemamadas.neospaxy.top:8080/3541717342673167/27bc2766868a/5735
+
 #EXTINF:-1, TyC Sports (Opc 2)
 https://live-04-11-tyc-app-web.vodgc.net/tyc24/index.m3u8
 
