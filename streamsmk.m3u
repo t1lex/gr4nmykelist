@@ -48,24 +48,6 @@ http://200.80.230.125:5056/Live/156e83fc40a27ad29aa75d08621524d0/eltrece_576.m3u
 #EXTINF:-1, America
 http://45.188.229.33:8000/play/a1a4
 
-#EXTINF:-1, El Nueve Buenos Aires
-http://138.59.227.20:8000/play/a08k
-
-#EXTINF:-1, TN Todo Noticias
-http://138.59.227.20:8000/play/a097
-
-#EXTINF:-1, C5N
-http://138.59.227.20:8000/play/a05v
-
-#EXTINF:-1, A24
-http://138.59.227.20:8000/play/a05u
-
-#EXTINF:-1, La Nacion+
-http://138.59.227.20:8000/play/a05y
-
-#EXTINF:-1, Cronica
-http://138.59.227.20:8000/play/a05w
-
 #EXTINF:-1, ENT Channel
 https://cdn.40mediagroup.com/live/c7eds/ENT_Channel/SA_LIVE_hls_enc/master.m3u8 
 
@@ -90,13 +72,10 @@ https://cdn.40mediagroup.com/live/c7eds/Totalmusic_Concerts/SA_LIVE_hls_enc/mast
 #EXTINF:-1, ENT Comedy
 https://cdn.40mediagroup.com/live/c7eds/Totalmusic_Dance/SA_LIVE_hls_enc/master.m3u8
 
-#EXTINF:-1, TL+
-https://cdn.40mediagroup.com/live/c7eds/TLMasSV/SA_LIVE_hls_enc/tracks-v1a1/mono.ts.m3u8
-
 #EXTINF:-1, Stream de TL+ de un astra
 http://216.244.158.194:8000/play/a0v9
 
-#EXTINF:-1, TNT Sports Premium Arg (2)
+#EXTINF:-1, TNT Sports Premium Arg opc 1
 http://181.209.37.74:8001/play/a06z/index.m3u8?token=miguel2026
 
 #EXTINF:-1, TNT Mexico
@@ -105,28 +84,19 @@ http://38.59.135.250:8001/play/a0aq
 #EXTINF:-1, Space Mexico
 http://45.172.92.111:8000/play/a0cg
 
-#EXTINF:-1, FOX Mexico
-http://escuadronx.com:8080/66zKrn45ds/EWaFk099fg/817158
-
-#EXTINF:-1, Eurosport 1 (Spain) (576p)
-http://45.134.141.161:2200/ARG/Eurosport_1_HD/index.m3u8
-
-#EXTINF:-1, Eurosport 2 (Spain)
-http://45.134.141.161:2200/ARG/Eurosport_2_HD/index.m3u8
-
-#EXTINF:-1, ESPN (Chile) (Opc 2)
+#EXTINF:-1, ESPN (Chile) fuera de aire
 http://m3u.tvcluboficial.com/free/ReachBot/Kip/1132.m3u8
 
 #EXTINF:-1, ESPN (Sur)
 http://38.3.176.165:15002/play/a0qu
 
-#EXTINF:-1, ESPN (Arg) (Opc 2)
+#EXTINF:-1, ESPN (Arg)
 http://181.209.37.74:8001/play/a099/index.m3u8?token=miguel2026
 
-#EXTINF:-1, ESPN (Co) (Opc 2)
+#EXTINF:-1, ESPN (Co) fuera de aire
 http://m3u.tvcluboficial.com/free/ReachBot/Kip/1107.m3u8
 
-#EXTINF:-1, ESPN (Mexico)
+#EXTINF:-1, ESPN (Mexico) fuera de aire
 http://m3u.tvcluboficial.com/free/ReachBot/Kip/401.m3u8
 
 #EXTINF:-1, ESPN (Br)
@@ -152,15 +122,6 @@ http://181.209.37.74:8001/play/a086/index.m3u8?token=miguel2026
 
 #EXTINF:-1, TDP España
 http://dejatedemamadas.neospaxy.top:8080/3541717342673167/27bc2766868a/5735
-
-#EXTINF:-1, TyC Sports (Opc 2)
-https://live-04-11-tyc-app-web.vodgc.net/tyc24/index.m3u8
-
-#EXTINF:-1, TyC Sp. Int
-http://190.128.214.97:64333/play/a01l
-
-#EXTINF:-1, TyC Internacional (Opc 2)
-http://181.78.88.113:9800/play/a0gx
 
 #EXTINF:-1, TyC Sports Inter opc 3
 http://45.170.130.224:8000/play/a020
@@ -192,80 +153,23 @@ http://181.224.255.210:8001/play/a0s8
 #EXTINF:-1, Dsports DGO
 http://38.252.208.34:40000/play/a0at
 
-#EXTINF:-1, Dsports Uruguay
+#EXTINF:-1, Dsports Uruguay fuera de aire
 http://m3u.tvcluboficial.com/free/ReachBot/Kip/312.m3u8
 
 #EXTINF:-1, VTV Plus Uruguay
 http://186.33.57.100:8000/play/a1st
 
-#EXTINF:-1, Tigo Sports PY (Opc 2)
-http://45.170.130.224:8000/play/a04r
-
-#EXTINF:-1, Tigo Sports PY (Opc 3)
-http://181.232.188.21:8282/play/a047
-
 #EXTINF:-1, Win Sports
 http://186.33.57.100:8000/play/a14s
 
-#EXTINF:-1, Fox One Mex
-http://escuadronx.com:8080/66zKrn45ds/EWaFk099fg/625613
-
-#EXTINF:-1, Fox One 🇲🇽 (Opc 2)
-http://escuadronx.com:8080/66zKrn45ds/EWaFk099fg/625615
-
-#EXTINF:-1, Fox One 🇲🇽 (Opc 3)
-http://escuadronx.com:8080/66zKrn45ds/EWaFk099fg/625616
-
-#EXTINF:-1, Fox One 🇲🇽 (Opc 4)
-http://escuadronx.com:8080/66zKrn45ds/EWaFk099fg/625617
-
-#EXTINF:-1, Fox One 🇲🇽 (Opc 5)
-http://escuadronx.com:8080/66zKrn45ds/EWaFk099fg/625618
-
-#EXTINF:-1, Fox One 🇲🇽 (Opc 6)
-http://escuadronx.com:8080/66zKrn45ds/EWaFk099fg/625619
-
-#EXTINF:-1, Fox One 🇲🇽 (Opc 7)
-http://escuadronx.com:8080/66zKrn45ds/EWaFk099fg/625620
-
 #EXTINF:-1, TUDN USA
 http://a30c858f.ottolok.net/iptv/ULNG8ZG7M8KEV6/31103/index.m3u8
-
-#EXTINF:-1, LPF Play 1
-https://liveassets-uvod-live-encoder-assets-1-static-2.encoders.immergo.tv/87c924d1-7969-44c2-9ab8-c97d3ed5b830/b254e33e-4f51-4596-bd39-a19faa651888/1/streamPlaylist-live.m3u8
- 
-#EXTINF:-1, LPF Play 2
-https://liveassets-uvod-live-encoder-assets-1-static-2.encoders.immergo.tv/9efc7771-aa5b-449c-885e-c027b360d088/0fc82036-265c-4b08-9e65-1e277175a318/1/streamPlaylist-live.m3u8
-
-#EXTINF:-1, LPF Play 3
-https://liveassets-uvod-live-encoder-assets-1-static-2.encoders.immergo.tv/c73c3185-5912-4efc-8b52-68580fbd268b/a2d73a18-5fb2-45bd-8622-a364301b681b/1/streamPlaylist-live.m3u8
-
-#EXTINF:-1, LPF Play 4
-https://liveassets-uvod-live-encoder-assets-1-static-2.encoders.immergo.tv/bad04c7a-68bf-4370-8ba0-4275297430ae/57a1815d-4a24-4bbb-a47f-47bd37ebce0c/1/streamPlaylist-live.m3u8
-
-#EXTINF:-1, LPF Play 5
-https://liveassets-uvod-live-encoder-assets-1-static-2.encoders.immergo.tv/448bbcf7-92a6-4044-8c9b-b0d3eaff302b/f10aa885-2537-4d35-9ee3-4cfa8f1e8abc/1/streamPlaylist-live.m3u8
-
-#EXTINF:-1, LPF Play 6
-https://liveassets-uvod-live-encoder-assets-1-static-2.encoders.immergo.tv/319cca5d-5790-4a6c-842e-e8018f745729/95f47ae9-7bce-4fdc-ab9e-619f3fb9864b/1/streamPlaylist-live.m3u8
-
-#EXTINF:-1, LPF Play 7
-https://liveassets-uvod-live-encoder-assets-1-static-2.encoders.immergo.tv/87c924d1-7969-44c2-9ab8-c97d3ed5b830/b254e33e-4f51-4596-bd39-a19faa651888/1/streamPlaylist-live.m3u8
-
-#EXTINF:-1, LPF Play 8
-https://liveassets-uvod-live-encoder-assets-1-static-2.encoders.immergo.tv/b985aa90-9bb1-416a-849c-f9d2c1e609fc/e287c12c-df8f-4ac2-84c1-104032023a4d/1/streamPlaylist-live.m3u8
 
 #EXTINF:-1, DK Mexico
 http://38.65.175.84:8000/play/a0an
 
 #EXTINF:-1, DK Latam
 http://179.1.87.75:8098/play/a0e5
-
-#EXTINF:-1, Canal 10 Uruguay
-http://186.33.57.100:8000/play/a2li
-
-#EXTINF:-1, Canal 4 Uruguay
-http://186.33.57.100:8000/play/a2s8
 
 #EXTINF:-1, HBO Este
 http://201.240.104.137:8000/play/hbO/index.m3u8
