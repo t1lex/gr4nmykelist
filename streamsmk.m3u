@@ -33,6 +33,9 @@ https://canal8mdq.unpocodeawita.workers.dev/
 #EXTINF:-1, Canal 9 Resistencia
 http://coninfo.net:1935/9linklivert/smil:9linkmultibr.smil/playlist.m3u8
 
+#EXTINF:-1, Canal 9 Litoral
+http://190.7.19.197:9000/play/a0lo
+
 #EXTINF:-1, El Trece Internacional
 http://45.184.109.10/live/69393EAE6ADBC65A68F942022362A202/23.m3u8
 
@@ -47,6 +50,9 @@ http://200.80.230.125:5056/Live/156e83fc40a27ad29aa75d08621524d0/eltrece_576.m3u
 
 #EXTINF:-1, America
 http://45.188.229.33:8000/play/a1a4
+
+#EXTINF:-1, El Nueve Buenos Aires
+http://190.7.19.197:9000/play/a03k
 
 #EXTINF:-1, ENT Channel
 https://cdn.40mediagroup.com/live/c7eds/ENT_Channel/SA_LIVE_hls_enc/master.m3u8 
@@ -122,6 +128,9 @@ http://181.209.37.74:8001/play/a086/index.m3u8?token=miguel2026
 
 #EXTINF:-1, TDP España
 http://dejatedemamadas.neospaxy.top:8080/3541717342673167/27bc2766868a/5735
+
+#EXTINF:-1, TyC Sports Argentina
+http://190.7.19.197:9000/play/a04w
 
 #EXTINF:-1, TyC Sports Inter opc 3
 http://45.170.130.224:8000/play/a020
