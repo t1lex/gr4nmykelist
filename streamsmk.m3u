@@ -1,5 +1,8 @@
 #EXTM3U
 
+#EXTINF:-1, Flow Eventos
+http://190.7.19.197:9000/play/a022
+
 #EXTINF:-1, Telefe Internacional
 http://190.60.60.114:8000/play/a00r
 
@@ -176,6 +179,9 @@ http://186.33.57.100:8000/play/a14s
 
 #EXTINF:-1, TUDN USA
 http://a30c858f.ottolok.net/iptv/ULNG8ZG7M8KEV6/31103/index.m3u8
+
+#EXTINF:-1, St★r Channel Feed Arg
+http://190.7.19.197:9000/play/a05w
 
 #EXTINF:-1, DK Mexico
 http://38.65.175.84:8000/play/a0an
